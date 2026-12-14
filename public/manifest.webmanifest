@@ -1,0 +1,10 @@
+{
+  "name": "Noughts - Tic Tac Toe",
+  "short_name": "Noughts",
+  "description": "A focused Tic-Tac-Toe game with real AI opponents.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f8fa",
+  "theme_color": "#0e7c86",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
